@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+torch
+torch-geometric
+networkx
+scikit-learn
+python-multipart

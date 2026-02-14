@@ -1,0 +1,4 @@
+project_id = "jqpnlzqccizcaslqqqjz"
+
+[functions.analyze-drug-interaction]
+verify_jwt = false
